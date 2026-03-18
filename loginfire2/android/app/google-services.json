@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "20847191809",
+    "project_id": "loginfire2-c7fb3",
+    "storage_bucket": "loginfire2-c7fb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20847191809:android:e23071eb5595df721b5d00",
+        "android_client_info": {
+          "package_name": "com.example.loginfire2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsE2Vj7P4_BYtQfD2QJOCuqb0hfawq4io"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
